@@ -488,6 +488,83 @@
       ],
       "reviewed_on": "2026-12-01",
       "source": "prior_review"
+    },
+    {
+      "original_title": "Energy and Civilization: A History",
+      "author": "Vaclav Smil",
+      "aliases": [
+        "Energy and Civilization"
+      ],
+      "reviewed_on": "2026-11-24",
+      "source": "prior_review"
+    },
+    {
+      "original_title": "Range: Why Generalists Triumph in a Specialized World",
+      "author": "David Epstein",
+      "aliases": [
+        "Range"
+      ],
+      "reviewed_on": "2026-11-25",
+      "source": "prior_review"
+    },
+    {
+      "original_title": "The Righteous Mind",
+      "author": "Jonathan Haidt",
+      "aliases": [
+        "The Righteous Mind: Why Good People Are Divided by Politics and Religion"
+      ],
+      "reviewed_on": "2026-11-26",
+      "source": "prior_review"
+    },
+    {
+      "original_title": "The Box",
+      "author": "Marc Levinson",
+      "aliases": [
+        "The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger"
+      ],
+      "reviewed_on": null,
+      "source": "prior_review"
+    },
+    {
+      "original_title": "How the World Really Works",
+      "author": "Vaclav Smil",
+      "aliases": [],
+      "reviewed_on": "2026-11-28",
+      "source": "prior_review"
+    },
+    {
+      "original_title": "Exit, Voice, and Loyalty",
+      "author": "Albert O. Hirschman",
+      "aliases": [],
+      "reviewed_on": "2026-11-29",
+      "source": "prior_review"
+    },
+    {
+      "original_title": "Why We Die: The New Science of Aging and the Quest for Immortality",
+      "author": "Venkatraman Ramakrishnan",
+      "aliases": [
+        "Why We Die"
+      ],
+      "reviewed_on": null,
+      "source": "prior_review"
+    },
+    {
+      "original_title": "The Logic of Collective Action: Public Goods and the Theory of Groups",
+      "author": "Mancur Olson",
+      "aliases": [
+        "The Logic of Collective Action"
+      ],
+      "reviewed_on": "2026-12-01",
+      "source": "prior_review"
+    },
+    {
+      "original_title": "Sustainable Energy — Without the Hot Air",
+      "author": "David J. C. MacKay",
+      "aliases": [
+        "Sustainable Energy - Without the Hot Air"
+      ],
+      "reviewed_on": "2026-12-02",
+      "source": "prior_review"
     }
   ]
 }
