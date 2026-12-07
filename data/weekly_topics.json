@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "policy": "Mỗi tuần ISO từ thứ hai đến chủ nhật: ưu tiên chủ đề người dùng đề xuất; nếu chưa có, tự chọn và lưu trước khi chọn sách. Giữ lịch sử, đọc SHA mới nhất trước khi cập nhật, không ghi đè tuần cũ. Đối chiếu reviewed.json. Phân biệt giả thuyết, dữ liệu và phản biện.",
+  "weeks": [
+    {
+      "week": "2026-W50",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-13",
+      "source": "user",
+      "title": "Sự phân hóa giàu nghèo và chuyển dịch quyền lực kinh tế",
+      "trigger": "Biến động gần đây của vàng và Bitcoin; kiểm chứng vai trò trú ẩn thay vì mặc định.",
+      "focus": "Phê phán các cơ chế của chủ nghĩa tư bản chi phối tài sản, thu nhập và tiêu dùng; kiểm chứng bằng dữ liệu, phản biện và các trường phái đối lập.",
+      "daily_focus": [
+        "Năng lực sản xuất và phân phối giá trị (liên hệ Jane Jacobs, đã review)",
+        "Tiền tệ, tín dụng và bất ổn giá tài sản",
+        "Tích lũy vốn và phân hóa tài sản qua thế hệ",
+        "Tài chính hóa",
+        "Độc quyền, địa tô và quyền định giá",
+        "Tiêu dùng, nợ và hình thành nhu cầu",
+        "Mô hình thay thế, phản biện và cải cách"
+      ]
+    }
+  ]
+}
