@@ -17,8 +17,38 @@
         "Tích lũy vốn và phân hóa tài sản qua thế hệ",
         "Tài chính hóa",
         "Độc quyền, địa tô và quyền định giá",
-        "Tiêu dùng, nợ và hình thành nhu cầu",
-        "Mô hình thay thế, phản biện và cải cách"
+        "Chuyên đề thực hành tổng hợp 5 sách: Đọc vị dòng tiền, tài sản và quyền lực kinh tế",
+        "Chuyên đề thực hành tổng hợp 5 sách: Đọc vị xã hội và vị thế kinh tế cá nhân"
+      ],
+      "special_sessions": [
+        {
+          "date": "2026-12-12",
+          "mode": "synthesis",
+          "focus": "Chuyên đề thực hành tổng hợp 5 sách: Đọc vị dòng tiền, tài sản và quyền lực kinh tế"
+        },
+        {
+          "date": "2026-12-13",
+          "mode": "synthesis",
+          "focus": "Chuyên đề thực hành tổng hợp 5 sách: Đọc vị xã hội và vị thế kinh tế cá nhân"
+        }
+      ]
+    },
+    {
+      "week": "2026-W51",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-20",
+      "source": "user",
+      "title": "Nghịch lý của sự tiến bộ: tâm lý và sức khỏe tinh thần trong xã hội hiện đại",
+      "trigger": "Vì sao tiến bộ vật chất có thể đi cùng khó khăn tâm lý?",
+      "focus": "Kiểm chứng xu hướng theo thời gian, tuổi, quốc gia; phân biệt tỷ lệ mắc, chẩn đoán, báo cáo; phân tích sinh học, xã hội, kinh tế, phản biện nhân quả và ứng dụng thực tế.",
+      "daily_focus": [
+        "Nghịch lý của sự tiến bộ",
+        "Bộ não trong môi trường không tương thích",
+        "Nền kinh tế của sự chú ý",
+        "So sánh xã hội và áp lực thành công",
+        "Cô đơn giữa một thế giới kết nối",
+        "Công việc, kiệt sức và sự mất tự chủ",
+        "Thiết kế đời sống lành mạnh về tinh thần"
       ]
     }
   ]
