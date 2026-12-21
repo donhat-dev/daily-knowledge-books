@@ -50,6 +50,23 @@
         "Công việc, kiệt sức và sự mất tự chủ",
         "Thiết kế đời sống lành mạnh về tinh thần"
       ]
+    },
+    {
+      "week": "2026-W52",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-27",
+      "source": "assistant",
+      "title": "Tri thức, học tập và năng lực tư duy trong thời đại AI",
+      "focus": "Cơ chế học, ghi nhớ, chuyển giao kỹ năng, chuyên môn, công cụ nhận thức và kiểm chứng năng lực độc lập.",
+      "daily_focus": [
+        "Học và ghi nhớ",
+        "Chuyên môn và luyện tập",
+        "Chuyển giao kiến thức",
+        "Tư duy phản biện",
+        "Công cụ nhận thức",
+        "Học tập tập thể",
+        "Thiết kế giáo dục"
+      ]
     }
   ]
 }
