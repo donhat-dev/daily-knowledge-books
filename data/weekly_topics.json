@@ -67,6 +67,23 @@
         "Học tập tập thể",
         "Thiết kế giáo dục"
       ]
+    },
+    {
+      "week": "2026-W53",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-03",
+      "source": "assistant",
+      "title": "Hạ tầng vật chất và giới hạn của nền kinh tế số",
+      "focus": "Năng lượng, vật liệu, chuỗi cung ứng và chi phí vật lý của công nghệ; kiểm chứng dữ liệu và đánh đổi.",
+      "daily_focus": [
+        "Vật liệu và khai khoáng",
+        "Điện và lưới điện",
+        "Bán dẫn",
+        "Nước và công nghiệp",
+        "Logistics và khả năng chống chịu",
+        "Tái chế và kinh tế tuần hoàn",
+        "Giới hạn tăng trưởng và đổi mới"
+      ]
     }
   ]
 }
